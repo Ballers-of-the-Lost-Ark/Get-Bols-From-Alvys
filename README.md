@@ -1,0 +1,2 @@
+# Get Bols From Alvys
+## This script takes an export file from a trucks assignments and downloads the invoices. This is perfect for getting all the bols/ratecons/invoices for a truck. If you have questions or problems you can email me at nzinn@sprucetrucking.com
